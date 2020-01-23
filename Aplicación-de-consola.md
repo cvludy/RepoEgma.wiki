@@ -13,5 +13,42 @@ Ejecutando un comando por una consola de windows como CMD o GIT o cualquier otra
  --pathexe=C:\Users\Administrador\data\executeproc.txt --option=1
 
 ```
+El comando "start" es utilizado para ejecutar aplicaciones .exe, ahora bien luego del nombre hay unas rutas de carpetas de windows finalizando cada una de ellas con el nombre de un archivo tales como client.csv, provider.csv, esto significa que la aplicación de consola requiere estas rutas.
 
-#### Código en C# 
+Cada ruta se compone de dos partes observemos la siguiente
+"--pathc=C:\Users\Administrador\data\client.csv"
+comienza con un --pathc, esto significa el nombre de la ruta y lo que viene despues del = es la ruta donde se guardaran los archivos generados por la aplicación, en este caso el archivo client.csv
+
+hay que tener en cuenta que el nombre --pathc es un nombre inventado por el desarrollador no es ningun comando del sistema al igual que todos los demás, lo que vale es lo que esta después del "=" que son las rutas donde se guardaran los archivos que genera la aplicación.
+
+Una aplicación de consola como la siguiente: 
+``` c#
+class TestClass
+{
+    static void Main(string[] args)
+    {
+        
+        Console.WriteLine(args.Length); // Muestra la cantidad de argumentos de args.
+        Console.WriteLine(args[0]); // --pathc=C:\Users\Administrador\data\client.csv 
+        Console.WriteLine(args[1]); // --pathpro=C:\Users\Administrador\data\provider.csv
+        Console.WriteLine(args[2]); // --pathpo=C:\Users\Administrador\data\point.csv
+        Console.WriteLine(args[3]); // --pathexe=C:\Users\Administrador\data\executeproc.txt
+        Console.WriteLine(args[4]); // --option=1
+
+    }
+}
+
+```
+Al ejecutar esta pieza de código a través de la consola (para esta ejecución ya debe de ser una aplicación compilada ver  
+[como compilar una aplicación de escritorio]() o se puede realizar con el debug de visual studio, para eso ver [agregar args en la depuración]()) se imprimirán los args como se muestra en el código comentado "args es un vector de tipo string"
+después del nombre del programa a ejecutar, lo que sigue serán los args cada argumento seguido de un espacio en blanco corresponderá a una posición del vector args.
+
+Este programa contiene los siguientes archivos que a su vez son clases:
+- [EngineCsv.cs]()
+- [ManagerFiles.cs]()
+- [OracleCon.cs]()
+- [Params.cs]()
+- [Program.cs]()
+- [Properties.cs]()
+ 
+##### puede dar click en alguno de esos archivos para profundizar en el código de la aplicación 
