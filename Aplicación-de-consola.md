@@ -43,6 +43,8 @@ Al ejecutar esta pieza de código a través de la consola (para esta ejecución 
 [como compilar una aplicación de escritorio]() o se puede realizar con el debug de visual studio, para eso ver [agregar args en la depuración]()) se imprimirán los args como se muestra en el código comentado "args es un vector de tipo string"
 después del nombre del programa a ejecutar, lo que sigue serán los args cada argumento seguido de un espacio en blanco corresponderá a una posición del vector args.
 
+para el ultimo argumento --option=1, es el valor que se utiliza para ejecutar todos los procedimientos necesarios que generan los archivos.
+
 Este programa contiene los siguientes archivos que a su vez son clases:
 - [EngineCsv.cs]()
 - [ManagerFiles.cs]()
