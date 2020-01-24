@@ -46,3 +46,15 @@ para ver el log que genera la aplicación ejecutar
 - [socket.io web oficial](https://socket.io/)
 - [ftp](https://www.npmjs.com/package/ftp)
 - [mysql2](https://www.npmjs.com/package/mysql2)
+
+#### descargar del SVN
+cuando descargue el proyecto del svn asegurese de antes de ejecutar la aplicación ejecute el comando
+```CMD
+npm install 
+```
+esto tomara el archivo package.json e instalara las librerías externas y dependencias de nodejs en la carpeta
+node_modules, si esto no se hace la aplicación se se ejecutara, y cuando valla subir un cambio al svn debe borrar la carpeta node_modules para que no suba esa cantidad de archivos al svn, luego de subir al svn vuelva a ejecutar el comando 
+```CMD
+npm install 
+```
+esto es porque la carpeta node_modules son una cantidad considerables de archivos .js y .json que demorar al realizar cada commit o cada update sobre el proyecto.
