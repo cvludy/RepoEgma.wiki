@@ -47,7 +47,7 @@ para ver el log que genera la aplicación ejecutar
 - [ftp](https://www.npmjs.com/package/ftp)
 - [mysql2](https://www.npmjs.com/package/mysql2)
 
-#### descargar del SVN
+#### recomendaciones sobre el SVN
 cuando descargue el proyecto del svn asegurese de antes de ejecutar la aplicación ejecute el comando
 ```CMD
 npm install 
