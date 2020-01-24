@@ -1,5 +1,6 @@
 #### Param.cs
-Esta clase devuelve cada unos de los argumentos pasados por la linea de comando de forma individual
+Esta clase devuelve cada unos de los argumentos pasados por la linea de comando
+ de forma individual
 ```c#
  class Param
 ```
@@ -14,10 +15,10 @@ Esta clase devuelve cada unos de los argumentos pasados por la linea de comando 
   /*constructor asigna p_args a args */
   public Param(string [] p_args);
 
-  /*busca en cada posición del vector el arg y lo vuelve a partir por el caracter "=" es decir si 
-  viene el arg --pathc=C:\\Users\\Ismael_Cabana\\client.csv quedaría de la forma 
-  ["--pathc","C:\\Users\\Ismael_Cabana\\client.csv"] y retornara la posición 1 de este vector es decir 
-  "C:\\Users\\Ismael_Cabana\\client.csv" y así para cada uno de los argumentos*/
+  /*busca en cada posición del vector el arg y lo vuelve a partir por el caracter "=" es decir
+ si viene el arg --pathc=C:\\Users\\Ismael_Cabana\\client.csv quedaría de la forma 
+  ["--pathc","C:\\Users\\Ismael_Cabana\\client.csv"] y retornara la posición 1 de este vector
+ es decir  "C:\\Users\\Ismael_Cabana\\client.csv" y así para cada uno de los argumentos*/
   private string BreakArgs(int index);
   /*los args pasados al programa siempre son 5:
    4 rutas
