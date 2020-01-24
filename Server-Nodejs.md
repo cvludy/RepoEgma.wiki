@@ -23,8 +23,26 @@ las librerias externas utilizadas se encuentran en el archivo package.json
 ```
 debe estar en la raíz del proyecto para ejecutar este comando o desde un lugar donde pueda ubicar el nombre del archivo principal
 ```CMD
- pm2 Schedule.js
+ pm2 start ScheduleApp.js -l
 
 ```
+para ver el log que genera la aplicación ejecutar
+```CMD
+ pm2 logs
+```
 
-Clases y Archivos utilizados en el proyecto
+##### Clases y Archivos utilizados en el proyecto
+- [ScheduleApp.js]()
+- [FtpClient.js]()
+- [Logger.js]()
+- [Shell.js]()
+- [time.json]()
+- [SSL]()
+
+#### Links de las librerías externas utilizadas
+
+- [node-schedule](https://www.npmjs.com/package/node-schedule)
+- [socket.io npm](https://www.npmjs.com/package/socket.io)
+- [socket.io web oficial](https://socket.io/)
+- [ftp](https://www.npmjs.com/package/ftp)
+- [mysql2](https://www.npmjs.com/package/mysql2)
