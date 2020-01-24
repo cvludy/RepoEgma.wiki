@@ -55,7 +55,7 @@ después del nombre del programa a ejecutar, lo que sigue serán los args cada a
 para el ultimo argumento --option=1, es el valor que se utiliza para ejecutar todos los procedimientos necesarios que generan los archivos.
 
 Este programa contiene los siguientes archivos que a su vez son clases:
-- [EngineCsv.cs]()
+- [EngineCsv.cs](https://github.com/cvludy/RepoEgma/wiki/EngineCsv.cs)
 - [ManagerFiles.cs]()
 - [OracleCon.cs]()
 - [Params.cs]()
