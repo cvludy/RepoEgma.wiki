@@ -56,10 +56,10 @@ para el ultimo argumento --option=1, es el valor que se utiliza para ejecutar to
 
 Este programa contiene los siguientes archivos que a su vez son clases:
 - [EngineCsv.cs](https://github.com/cvludy/RepoEgma/wiki/EngineCsv.cs)
-- [ManagerFiles.cs]()
-- [OracleCon.cs]()
-- [Params.cs]()
-- [Program.cs]()
-- [Properties.cs]()
+- [ManagerFiles.cs](https://github.com/cvludy/RepoEgma/wiki/ManagerFiles.cs)
+- [OracleCon.cs](https://github.com/cvludy/RepoEgma/wiki/OracleCon.cs)
+- [Params.cs](https://github.com/cvludy/RepoEgma/wiki/Param.cs)
+- [Program.cs](https://github.com/cvludy/RepoEgma/wiki/Program.cs)
+- [Properties.cs](https://github.com/cvludy/RepoEgma/wiki/Properties.cs)
  
 ##### puede dar click en alguno de esos archivos para profundizar en el código de la aplicación 
