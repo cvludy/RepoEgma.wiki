@@ -12,9 +12,9 @@ class Shell;
 #### Métodos 
 
 ```js
-/* usa la librería interna de nodejs child_proccess con el cual puede ejecutar
- comandos que normalmente se ejecutan por la consola cmd u otra, esta ejecuta
- el comando para ejecutar la aplicación de consola con sus respectivos args
+/* usa la librería interna de nodejs child_proccess
+ que se ejecuta comandos por la consola cmd u otra, esta ejecutara 
+ el comando con sus respectivos args
  que darán como resultado la generación de los archivos */
 promise runCommand();
 ```
