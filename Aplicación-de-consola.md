@@ -13,6 +13,15 @@ Ejecutando un comando por una consola de windows como CMD o GIT o cualquier otra
  --pathexe=C:\Users\Administrador\data\executeproc.txt --option=1
 
 ```
+esta siempre es la forma en que deben pasarse los args, de lo contrario la aplicación puede fallar.
+
+- --pathc=C:\Users\Administrador\data\client.csv  -> 0
+- --pathpro=C:\Users\Administrador\data\provider.csv -> 1
+- --pathpo=C:\Users\Administrador\data\point.csv -> 2
+- --pathexe=C:\Users\Administrador\data\executeproc.txt -> 3
+- --option=1 -> 4
+
+
 El comando "start" es utilizado para ejecutar aplicaciones .exe, ahora bien luego del nombre hay unas rutas de carpetas de windows finalizando cada una de ellas con el nombre de un archivo tales como client.csv, provider.csv, esto significa que la aplicación de consola requiere estas rutas.
 
 Cada ruta se compone de dos partes observemos la siguiente
