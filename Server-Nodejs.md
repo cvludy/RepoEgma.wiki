@@ -11,17 +11,20 @@ opción de Hora-Ftp del menú de configuración de Ludycommerce Emgesa, haciendo
 las librerias externas utilizadas se encuentran en el archivo package.json
 ```js
   "dependencies": {
-    "cookie-parser": "~1.4.3", 
-    "debug": "~2.6.9",
-    "express": "~4.16.0",
-    "ftp": "^0.3.10",
-    "http-errors": "~1.6.2",
-    "morgan": "~1.9.0",
-    "mysql2": "^1.6.5",
-    "node-schedule": "^1.3.2",
-    "oracledb": "^3.1.2", // 
-    "pug": "2.0.0-beta11", // dependecia de express 
+    "ftp": "^0.3.10", // cliente del protocolo ftp para envio de archivos
+    "mysql2": "^1.6.5", // cliente de la base de datos mysql
+    "node-schedule": "^1.3.2", // permite la ejecución de tareas por estampillas de tiempo
     "socket.io": "^2.2.0", // se utiliza para socket.io
   }
 
+/* también esta en el servidor productivo un paquete llamado pm2 debido a que fue
+ instalado de forma global no pertenece al proyecto sino a todos los proyectos nodejs
+ que se creen y quieran utilizarlo. pm2 es un administrador de procesos de aplicaciones nodejs */
 ```
+debe estar en la raíz del proyecto para ejecutar este comando o desde un lugar donde pueda ubicar el nombre del archivo principal
+```CMD
+ pm2 Schedule.js
+
+```
+
+Clases y Archivos utilizados en el proyecto
