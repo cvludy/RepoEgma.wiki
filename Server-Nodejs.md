@@ -32,11 +32,11 @@ para ver el log que genera la aplicación ejecutar
 ```
 
 ##### Clases y Archivos utilizados en el proyecto
-- [ScheduleApp.js]()
-- [FtpClient.js]()
-- [Logger.js]()
-- [Shell.js]()
-- [time.json]()
+- [ScheduleApp.js](https://github.com/cvludy/RepoEgma/wiki/ScheduleApp.js)
+- [FtpClient.js](https://github.com/cvludy/RepoEgma/wiki/FtpClient.js)
+- [Logger.js](https://github.com/cvludy/RepoEgma/wiki/Logger.js)
+- [Shell.js](https://github.com/cvludy/RepoEgma/wiki/Shell.js)
+- [time.json](https://github.com/cvludy/RepoEgma/wiki/time.json)
 - [SSL](https://github.com/cvludy/RepoEgma/wiki/SLL)
 
 #### Links de las librerías externas utilizadas
