@@ -37,7 +37,7 @@ para ver el log que genera la aplicación ejecutar
 - [Logger.js]()
 - [Shell.js]()
 - [time.json]()
-- [SSL]()
+- [SSL](https://github.com/cvludy/RepoEgma/wiki/SLL)
 
 #### Links de las librerías externas utilizadas
 
