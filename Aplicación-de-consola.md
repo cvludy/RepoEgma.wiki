@@ -49,7 +49,7 @@ class TestClass
 
 ```
 Al ejecutar esta pieza de código a través de la consola (para esta ejecución ya debe de ser una aplicación compilada ver  
-[como compilar una aplicación de escritorio](https://github.com/cvludy/RepoEgma/wiki/_new) o como  se puede realizar con el debug de visual studio, para eso ver [agregar args en la depuración](https://github.com/cvludy/RepoEgma/wiki/_new)) se imprimirán los args como se muestra en el código comentado "args es un vector de tipo string"
+[como compilar una aplicación de escritorio](https://github.com/cvludy/RepoEgma/wiki/Compilar-App-y-agregar-args-al-DEBUG) o como  se puede realizar con el debug de visual studio, para eso ver [agregar args en la depuración](https://github.com/cvludy/RepoEgma/wiki/Compilar-App-y-agregar-args-al-DEBUG)) se imprimirán los args como se muestra en el código comentado "args es un vector de tipo string"
 después del nombre del programa a ejecutar, lo que sigue serán los args cada argumento seguido de un espacio en blanco corresponderá a una posición del vector args.
 
 para el ultimo argumento --option=1, es el valor que se utiliza para ejecutar todos los procedimientos necesarios que generan los archivos.
