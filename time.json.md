@@ -1,0 +1,1 @@
+es un archivo cuya funcionalidad es guardar la hora de ejecución de la generación y envió de los archivos .csv al servidor ftp, este archivo se modifica cada vez que se cambia la fecha desde la opción hora ftp, esta en el directorio del servidor de nodejs y se cambia a través de eventos de socket.io
