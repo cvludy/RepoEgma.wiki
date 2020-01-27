@@ -1,5 +1,5 @@
 Esta pequeña aplicación tiene como objetivo obtener los datos de la base de datos, en este caso ludycommerce EMGESA,
-con el fin de generar unos 3 archivos llamados cliente, punto, provedor con extensión .csv, para saber el porque se tomo esta decisión ir a [link wiki]().
+con el fin de generar unos 3 archivos llamados cliente, punto, provedor con extensión .csv, para saber el porque se tomo esta decisión ir a [¿Porque una app de escritorio?](https://github.com/cvludy/RepoEgma/wiki/%C2%BFPorque-2-Aplicaciones-distintas%3F).
 
 Esta aplicación fue desarrollada en C# usando el proyecto consola para la versión de net framework 4.0 y IDE Visual Studio 2010.
 
